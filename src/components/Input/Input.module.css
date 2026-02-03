@@ -1,0 +1,72 @@
+.root {
+  display: grid;
+  gap: 6px;
+}
+
+.label {
+  font-size: 14px;
+}
+
+.field {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input {
+  width: 100%;
+  padding: 10px 44px 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+}
+
+.input:focus {
+  border-color: #888;
+}
+
+.input:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.inputError {
+  border-color: #d33;
+}
+
+.error {
+  font-size: 12px;
+  color: #d33;
+}
+
+.iconButton {
+  position: absolute;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.iconButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.eyeButton {
+  right: 8px;
+  font-size: 14px;
+}
+
+.clearButton {
+  right: 36px;
+  font-size: 16px;
+}
+
+.field:not(:has(.eyeButton)) .clearButton {
+  right: 8px;
+}

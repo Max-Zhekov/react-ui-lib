@@ -1,0 +1,81 @@
+.wrapper {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 1000;
+}
+
+.toast {
+  min-width: 280px;
+  max-width: 360px;
+
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+
+  padding: 12px;
+  border-radius: 12px;
+
+  background: #fff;
+  border: 1px solid #ddd;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+
+  transition:
+    opacity 200ms ease,
+    transform 200ms ease;
+}
+
+.toastOpen {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.toastClosing {
+  opacity: 0;
+  transform: translateY(8px);
+}
+
+.content {
+  flex: 1;
+}
+
+.title {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.message {
+  font-size: 14px;
+  line-height: 1.4;
+  opacity: 0.9;
+}
+
+.closeButton {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 18px;
+  line-height: 1;
+  padding: 4px;
+  opacity: 0.8;
+}
+
+.closeButton:hover {
+  opacity: 1;
+}
+
+.success {
+  border-color: #bfe8c8;
+}
+
+.info {
+  border-color: #c7dcff;
+}
+
+.warning {
+  border-color: #ffe2a6;
+}
+
+.error {
+  border-color: #ffc1c1;
+}
